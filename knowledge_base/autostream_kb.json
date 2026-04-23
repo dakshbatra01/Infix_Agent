@@ -1,0 +1,136 @@
+{
+  "plans": {
+    "Basic": {
+      "price": "$29/month",
+      "videos_per_month": "10 videos/month",
+      "resolution": "720p",
+      "exports": "Limited (10/month)",
+      "ai_captions": false,
+      "advanced_analytics": false,
+      "support": "Email (48-hour response)",
+      "templates": "50+ creator templates",
+      "trial": "7-day free trial",
+      "best_for": "Creators just starting out, testing workflows, posting 1-4 times per month"
+    },
+    "Pro": {
+      "price": "$79/month",
+      "videos_per_month": "Unlimited",
+      "resolution": "4K",
+      "exports": "Unlimited",
+      "ai_captions": true,
+      "advanced_analytics": true,
+      "support": "24/7 Live Chat + Priority Email",
+      "templates": "50+ creator templates + Pro exclusives",
+      "trial": "7-day free trial",
+      "best_for": "Serious creators posting frequently, needing 4K, captions, and unlimited exports"
+    }
+  },
+  "features": {
+    "ai_captions": {
+      "available_on": ["Pro"],
+      "description": "Auto-generate accurate captions for accessibility and broader reach. Supports 30+ languages. Saves 1-2 hours per video for daily creators.",
+      "value_prop": "Creators with captions get 40% more watch time on average."
+    },
+    "4k_export": {
+      "available_on": ["Pro"],
+      "description": "Export videos in full 4K Ultra HD resolution — perfect for YouTube and high-quality brand content.",
+      "value_prop": "Required for YouTube Premium quality badge and brand sponsorships."
+    },
+    "unlimited_exports": {
+      "available_on": ["Pro"],
+      "description": "No monthly cap on video exports. Essential for daily or multi-platform creators.",
+      "value_prop": "Basic limits you to 10 exports/month — Pro removes that ceiling entirely."
+    },
+    "advanced_analytics": {
+      "available_on": ["Pro"],
+      "description": "Track video performance, audience retention, engagement rates, and compare across platforms.",
+      "value_prop": "Data-driven creators grow 3x faster on average."
+    },
+    "templates": {
+      "available_on": ["Basic", "Pro"],
+      "description": "50+ professionally designed creator templates for intros, outros, titles, and transitions.",
+      "value_prop": "Cut editing time by 60% using ready-made templates."
+    },
+    "multi_platform": {
+      "available_on": ["Basic", "Pro"],
+      "description": "Auto-resize and format videos for YouTube, Instagram Reels, TikTok, LinkedIn, and Twitch.",
+      "value_prop": "Repurpose one video across 5 platforms in minutes."
+    }
+  },
+  "policies": {
+    "refund": {
+      "policy": "Refunds are available within 7 days of purchase. No refunds after 7 days.",
+      "how_to": "Email support@autostream.io with your order ID within 7 days.",
+      "exceptions": "Refunds are not available for accounts that have exceeded 50% of their monthly quota."
+    },
+    "cancellation": {
+      "policy": "Cancel anytime. No contracts, no hidden fees.",
+      "effect": "Access continues until the end of the current billing period.",
+      "data_retention": "Your projects are retained for 30 days after cancellation."
+    },
+    "trial": {
+      "duration": "7 days",
+      "requires_card": false,
+      "available_on": ["Basic", "Pro"],
+      "policy": "Full access for 7 days, no credit card required. Downgraded to free tier if not subscribed after trial."
+    },
+    "upgrade_downgrade": {
+      "policy": "Upgrade or downgrade anytime from your dashboard.",
+      "billing": "Upgrades are prorated — you only pay the difference for the remaining billing period. Downgrades take effect at the next billing cycle."
+    },
+    "support": {
+      "Basic": "Email support with 48-hour response time.",
+      "Pro": "24/7 live chat + priority email with 2-hour response guarantee."
+    }
+  },
+  "faq": [
+    {
+      "q": "Can I switch between plans?",
+      "a": "Yes, you can upgrade or downgrade anytime from your dashboard. Upgrades are instant and prorated. Downgrades take effect at the next billing cycle."
+    },
+    {
+      "q": "Is there a free trial?",
+      "a": "Yes, both Basic and Pro offer a 7-day free trial with no credit card required. You get full access to all features on the plan you choose."
+    },
+    {
+      "q": "What platforms does AutoStream support?",
+      "a": "AutoStream supports YouTube, Instagram, TikTok, LinkedIn, and Twitch. It auto-formats your videos for each platform's specs."
+    },
+    {
+      "q": "Do I need to install anything?",
+      "a": "No. AutoStream is entirely browser-based. No downloads or installations required."
+    },
+    {
+      "q": "What happens if I exceed my video limit on Basic?",
+      "a": "On Basic, you get 10 videos/month. Once you hit the limit, you can upgrade to Pro or wait for the next billing cycle."
+    },
+    {
+      "q": "Is 4K available on Basic?",
+      "a": "No. 4K export is a Pro-exclusive feature. Basic supports up to 720p resolution."
+    },
+    {
+      "q": "Why is Pro $79 vs Basic $29?",
+      "a": "Pro includes unlimited videos, 4K export, AI captions, 24/7 live support, and advanced analytics. For creators who post regularly, the value per video becomes significantly cheaper than Basic."
+    },
+    {
+      "q": "Does Pro include AI captions?",
+      "a": "Yes. Pro includes unlimited AI-generated captions in 30+ languages, included in the plan price."
+    },
+    {
+      "q": "Are there any long-term contracts?",
+      "a": "No contracts. Both plans are month-to-month and you can cancel anytime."
+    },
+    {
+      "q": "How does support work?",
+      "a": "Basic users get email support with a 48-hour response time. Pro users get 24/7 live chat and priority email with a 2-hour response guarantee."
+    }
+  ],
+  "company": {
+    "name": "AutoStream",
+    "tagline": "Your AI-powered content creation partner",
+    "founded": "2023",
+    "users": "50,000+ content creators",
+    "mission": "Helping creators spend less time editing and more time creating.",
+    "contact": "support@autostream.io"
+  }
+}
