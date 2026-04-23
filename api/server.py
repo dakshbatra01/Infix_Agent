@@ -117,7 +117,8 @@ async def list_leads():
 # Static UI
 # ──────────────────────────────────────────────────────────────────────────────
 
-_UI_DIR = Path(__file__).parent.parent / "ui"
+_BASE_DIR = Path(__file__).resolve().parent.parent
+_UI_DIR = _BASE_DIR / "ui"
 
 if _UI_DIR.exists():
     app.mount("/static", StaticFiles(directory=str(_UI_DIR)), name="static")
